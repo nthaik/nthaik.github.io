@@ -1,0 +1,3 @@
+# GitHub Pages: copy files as they are. Folders starting with "_" are not published.
+exclude:
+  - README.md
